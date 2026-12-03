@@ -1,0 +1,69 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#58a6ff" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#3fb950" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Terminal Card -->
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="url(#dotGrid)"/>
+
+  <!-- Top Window Bar -->
+  <path d="M1 15C1 7.26801 7.26801 1 15 1H885C892.732 1 899 7.26801 899 15V38H1V15Z" fill="#161b22"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="60" cy="20" r="5.5" fill="#27c93f"/>
+
+  <!-- Terminal Title -->
+  <text x="450" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    abdelaziz@dublin: ~/profile — zsh
+  </text>
+
+  <!-- Prompt Line -->
+  <text x="38" y="76" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">
+    ❯
+  </text>
+  <text x="56" y="76" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+    whoami --verbose
+  </text>
+
+  <!-- Main Name -->
+  <text x="38" y="122" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">
+    Abdelaziz Eroui
+  </text>
+
+  <!-- Role & Location -->
+  <text x="38" y="154" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="600">
+    Software Engineer · Site Reliability Engineering @ Google
+  </text>
+  <text x="38" y="178" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    Dublin, Ireland  ·  Distributed Systems, Infrastructure &amp; Tooling
+  </text>
+
+  <!-- Right-side Status Pill -->
+  <rect x="642" y="146" width="220" height="34" rx="17" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="662" cy="163" r="4.5" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="676" y="167.5" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    swe · distributed · infra
+  </text>
+
+  <!-- Bottom Accent Line -->
+  <rect x="38" y="206" width="824" height="2" rx="1" fill="url(#accentLine)"/>
+</svg>
