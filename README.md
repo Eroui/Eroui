@@ -78,6 +78,7 @@ languages:  [English, French, Arabic]
 </div>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Eroui&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Eroui's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eroui&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <a href="https://github.com/Eroui?tab=repositories">
+    <img src="https://raw.githubusercontent.com/Eroui/Eroui/output/github-stats.svg" alt="Eroui's GitHub Telemetry" width="100%" />
+  </a>
 </p>
