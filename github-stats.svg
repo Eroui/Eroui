@@ -1,0 +1,46 @@
+<svg width="820" height="175" viewBox="0 0 820 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="818" height="173" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <line x1="425" y1="22" x2="425" y2="153" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left Panel: GitHub Telemetry -->
+  <text x="28" y="38" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">
+    $ gh telemetry --user Eroui
+  </text>
+
+  <text x="28" y="72" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Public Repos</text>
+  <text x="220" y="72" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">45</text>
+
+  <text x="28" y="98" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Total Stars</text>
+  <text x="220" y="98" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">24</text>
+
+  <text x="28" y="124" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Forks Earned</text>
+  <text x="220" y="124" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">8</text>
+
+  <text x="28" y="150" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">GitHub Member</text>
+  <text x="220" y="150" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">Since 2015</text>
+
+  <!-- Right Panel: Top Languages -->
+  <text x="460" y="38" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">
+    Top Languages (Public Repos)
+  </text>
+  <clipPath id="barClip">
+    <rect x="460" y="72" width="320" height="10" rx="5"/>
+  </clipPath>
+  <g clip-path="url(#barClip)">
+  <rect x="460" y="72" width="169" height="10" fill="#B07219"/>
+  <rect x="629" y="72" width="56" height="10" fill="#00ADD8"/>
+  <rect x="685" y="72" width="38" height="10" fill="#555555"/>
+  <rect x="723" y="72" width="38" height="10" fill="#DEA584"/>
+  <rect x="761" y="72" width="19" height="10" fill="#3178C6"/>
+  </g>
+  <circle cx="465" cy="100" r="4.5" fill="#B07219"/>
+  <text x="476" y="104" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Java <tspan fill="#8b949e">53%</tspan></text>
+  <circle cx="630" cy="100" r="4.5" fill="#00ADD8"/>
+  <text x="641" y="104" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Go <tspan fill="#8b949e">18%</tspan></text>
+  <circle cx="465" cy="122" r="4.5" fill="#555555"/>
+  <text x="476" y="126" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">C <tspan fill="#8b949e">12%</tspan></text>
+  <circle cx="630" cy="122" r="4.5" fill="#DEA584"/>
+  <text x="641" y="126" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Rust <tspan fill="#8b949e">12%</tspan></text>
+  <circle cx="465" cy="144" r="4.5" fill="#3178C6"/>
+  <text x="476" y="148" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">TypeScript <tspan fill="#8b949e">6%</tspan></text>
+</svg>
